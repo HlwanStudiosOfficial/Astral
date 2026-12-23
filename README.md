@@ -13,7 +13,7 @@ Port forwarder for PCs.
 
 ## Installation
 
-1. Grab the latest Astral.exe from [releases](https://github.com/HlwanStudiosOfficial/Astral/releases).
+1. Grab the latest Astral.exe from [releases](https://github.com/Theamyestone/Astral/releases).
 2. Open Astral.exe if any prompts appear warning if it's unknown, click Run this file anyway.
 3. Enjoy!
 
